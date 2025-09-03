@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fases del Proyecto de Software</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="main-header">
+  <h1>LABORATORIO #2</h1>
+  <p class="subtitle">Ciclo de Vida del Desarrollo de Software (SDLC)</p>
+</header>
+
+<!-- Video introductorio -->
+<section class="video-intro-sdlc container">
+  <div class="video-header">
+    <h2>¿Qué es el ciclo de vida del software?</h2>
+    <p>Conoce los fundamentos del SDLC (Ciclo de Vida del Desarrollo de Software.) antes de explorar cada fase en detalle</p>
+  </div>
+  <div class="video-wrapper">
+    <iframe 
+      src="https://www.youtube.com/embed/TLVDBAo1aEY"
+      title="Ciclo de vida desarrollo de software | Qué es el ..."
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </div>
+</section>
+
+<div class="timeline container">
+
+  <!-- Fase 1 -->
+  <div class="fase">
+    <input type="checkbox" id="fase1">
+    <div class="numero">01</div>
+    <div class="contenido">
+      <label class="header" for="fase1">
+        <div>
+          <h2>Obtención de Requerimientos</h2>
+          <p>Identificación y documentación de las necesidades del cliente</p>
+        </div>
+        <span class="expand-icon">+</span>
+      </label>
+      <div class="mas-info">
+        <p><b>Objetivo:</b> Identificar y documentar necesidades y expectativas de stakeholders de forma clara y completa, evitando malentendidos en etapas posteriores.</p>
+        <h4>Actividades Principales:</h4>
+        <ul>
+          <li>Entrevistas con usuarios clave y stakeholders para comprender necesidades reales.</li>
+          <li>Revisión de documentación existente y análisis de procesos actuales.</li>
+          <li>Talleres de prototipado y creación de flujos de procesos preliminares.</li>
+          <li>Observación directa de actividades del negocio para identificar requerimientos implícitos.</li>
+          <li>Clasificación inicial de requerimientos según prioridad y criticidad.</li>
+        </ul>
+        <h4>Roles involucrados:</h4>
+        <ul>
+          <li>Analista de negocio: recopila y organiza información.</li>
+          <li>Gerente de proyecto: asegura alcance y cronograma.</li>
+          <li>Usuarios clave: validan requerimientos y aportan información crítica.</li>
+        </ul>
+        <h4>Entregables:</h4>
+        <ul class="deliverables">
+          <li>Documento preliminar de requerimientos.</li>
+          <li>Actas de reuniones con acuerdos y decisiones.</li>
+          <li>Casos de uso iniciales y diagramas de flujo conceptuales.</li>
+        </ul>
+        <img src="assets/requisitos.webp" alt="Obtención de requerimientos">
+      </div>
+    </div>
+  </div>
+
+  <!-- Fase 2 -->
+  <div class="fase">
+    <input type="checkbox" id="fase2">
+    <div class="numero">02</div>
+    <div class="contenido">
+      <label class="header" for="fase2">
+        <div>
+          <h2>Análisis de Requerimientos</h2>
+          <p>Examen, refinamiento y validación de los requerimientos obtenidos</p>
+        </div>
+        <span class="expand-icon">+</span>
+      </label>
+      <div class="mas-info">
+        <p><b>Objetivo:</b> Refinar, priorizar y validar los requerimientos, garantizando que sean completos, consistentes y factibles, y que cumplan con los objetivos de negocio.</p>
+        <h4>Actividades Principales:</h4>
+        <ul>
+          <li>Clasificación de requerimientos funcionales, no funcionales y de calidad.</li>
+          <li>Priorización según impacto en el negocio, urgencia y dependencias.</li>
+          <li>Análisis de factibilidad técnica, económica y de recursos disponibles.</li>
+          <li>Validación formal con stakeholders y revisión de inconsistencias.</li>
+          <li>Creación de matrices de trazabilidad para asegurar seguimiento durante todo el proyecto.</li>
+        </ul>
+        <h4>Roles involucrados:</h4>
+        <ul>
+          <li>Analista de negocio: detalla y valida requerimientos.</li>
+          <li>Arquitecto de software: verifica factibilidad técnica y compatibilidad.</li>
+          <li>Gerente de proyecto: asegura alineación con objetivos y alcance.</li>
+        </ul>
+        <h4>Entregables:</h4>
+        <ul class="deliverables">
+          <li>SRS (Especificación de Requerimientos de Software).</li>
+          <li>Casos de uso detallados y diagramas UML.</li>
+          <li>Matriz de trazabilidad y plan de aprobación formal.</li>
+        </ul>
+        <img src="assets/analisis.png" alt="Análisis de requerimientos">
+      </div>
+    </div>
+  </div>
+
+  <!-- Fase 3 -->
+  <div class="fase">
+    <input type="checkbox" id="fase3">
+    <div class="numero">03</div>
+    <div class="contenido">
+      <label class="header" for="fase3">
+        <div>
+          <h2>Diseño del Software</h2>
+          <p>Definición de arquitectura, componentes e interfaces del sistema</p>
+        </div>
+        <span class="expand-icon">+</span>
+      </label>
+      <div class="mas-info">
+        <p><b>Objetivo:</b> Elaborar la arquitectura y diseño detallado del software, definiendo componentes, interfaces y estructura para una implementación eficiente y escalable.</p>
+        <h4>Actividades Principales:</h4>
+        <ul>
+          <li>Diseño de arquitectura modular y escalable del sistema.</li>
+          <li>Creación de diagramas UML (clases, secuencia, actividades) y prototipos de interfaz.</li>
+          <li>Diseño lógico y físico de base de datos, considerando integridad y rendimiento.</li>
+          <li>Definición de patrones de diseño, estándares de codificación y guías de estilo.</li>
+          <li>Revisión y aprobación del diseño con todos los roles involucrados.</li>
+        </ul>
+        <h4>Roles involucrados:</h4>
+        <ul>
+          <li>Arquitecto de software: define estructura y componentes principales.</li>
+          <li>Diseñador UX/UI: asegura usabilidad y experiencia de usuario.</li>
+          <li>Ingeniero de base de datos: diseña estructuras de almacenamiento y relaciones.</li>
+        </ul>
+        <h4>Entregables:</h4>
+        <ul class="deliverables">
+          <li>Documentos de arquitectura y diseño detallado.</li>
+          <li>Mockups, wireframes y prototipos navegables.</li>
+          <li>Modelo de datos, diagramas ER y documentación de estándares.</li>
+        </ul>
+        <img src="assets/diseño.png" alt="Diseño del Software">
+      </div>
+    </div>
+  </div>
+
+  <!-- Fase 4 -->
+  <div class="fase">
+    <input type="checkbox" id="fase4">
+    <div class="numero">04</div>
+    <div class="contenido">
+      <label class="header" for="fase4">
+        <div>
+          <h2>Desarrollo del Software</h2>
+          <p>Implementación del código fuente según diseños y especificaciones</p>
+        </div>
+        <span class="expand-icon">+</span>
+      </label>
+      <div class="mas-info">
+        <p><b>Objetivo:</b> Implementar el software cumpliendo los estándares de calidad, integrando componentes, realizando pruebas unitarias y asegurando documentación clara.</p>
+        <h4>Actividades Principales:</h4>
+        <ul>
+          <li>Codificación de módulos siguiendo el diseño y patrones definidos.</li>
+          <li>Desarrollo de interfaces, APIs y servicios para integración con sistemas existentes.</li>
+          <li>Pruebas unitarias y de integración inicial para validar funcionalidad.</li>
+          <li>Documentación de código y generación de manuales técnicos internos.</li>
+          <li>Revisión de código y seguimiento de errores durante desarrollo.</li>
+        </ul>
+        <h4>Roles involucrados:</h4>
+        <ul>
+          <li>Desarrolladores front-end y back-end: implementan la funcionalidad.</li>
+          <li>Integradores: aseguran la correcta unión de módulos.</li>
+          <li>QA inicial: verifica cumplimiento de requerimientos básicos.</li>
+        </ul>
+        <h4>Entregables:</h4>
+        <ul class="deliverables">
+          <li>Código fuente funcional y documentado.</li>
+          <li>Scripts de base de datos y configuraciones necesarias.</li>
+          <li>Documentación técnica y manuales de referencia.</li>
+        </ul>
+        <img src="assets/desarrollo-de-software.jpg" alt="Desarrollo del Software">
+      </div>
+    </div>
+  </div>
+
+  <!-- Fase 5 -->
+  <div class="fase">
+    <input type="checkbox" id="fase5">
+    <div class="numero">05</div>
+    <div class="contenido">
+      <label class="header" for="fase5">
+        <div>
+          <h2>Pruebas y Aseguramiento de Calidad</h2>
+          <p>Verificación de que el software cumple con los requerimientos y funciona correctamente</p>
+        </div>
+        <span class="expand-icon">+</span>
+      </label>
+      <div class="mas-info">
+        <p><b>Objetivo:</b> Asegurar que el software cumpla con los requerimientos funcionales y no funcionales, ofreciendo calidad, estabilidad y seguridad antes de su despliegue.</p>
+        <h4>Actividades Principales:</h4>
+        <ul>
+          <li>Diseño de casos de prueba funcionales, de integración y de sistema.</li>
+          <li>Pruebas de aceptación por parte de usuarios y stakeholders.</li>
+          <li>Pruebas de rendimiento, seguridad y usabilidad para garantizar experiencia óptima.</li>
+          <li>Automatización de pruebas y registro de resultados en herramientas de seguimiento.</li>
+          <li>Corrección de defectos y validación de soluciones implementadas.</li>
+        </ul>
+        <h4>Roles involucrados:</h4>
+        <ul>
+          <li>QA (Quality Assurance): planifica y ejecuta pruebas.</li>
+          <li>Testers funcionales: verifican que se cumplan requerimientos.</li>
+          <li>Equipo de desarrollo: corrige errores detectados.</li>
+        </ul>
+        <h4>Entregables:</h4>
+        <ul class="deliverables">
+          <li>Plan de pruebas y criterios de aceptación.</li>
+          <li>Reportes de ejecución, defectos y soluciones aplicadas.</li>
+          <li>Certificados de calidad y cumplimiento de requerimientos.</li>
+        </ul>
+        <img src="assets/analisis2.jpg" alt="Pruebas de Software">
+      </div>
+    </div>
+  </div>
+
+  <!-- Fase 6 -->
+  <div class="fase">
+    <input type="checkbox" id="fase6">
+    <div class="numero">06</div>
+    <div class="contenido">
+      <label class="header" for="fase6">
+        <div>
+          <h2>Despliegue o Puesta en Marcha</h2>
+          <p>Instalación y configuración del software en producción</p>
+        </div>
+        <span class="expand-icon">+</span>
+      </label>
+      <div class="mas-info">
+        <p><b>Objetivo:</b> Instalar y poner en operación el software en el ambiente de producción, asegurando funcionalidad y soporte inicial para los usuarios finales.</p>
+        <h4>Actividades Principales:</h4>
+        <ul>
+          <li>Preparación del entorno de producción y validación de compatibilidad.</li>
+          <li>Instalación de software, dependencias y licencias.</li>
+          <li>Migración de datos desde sistemas antiguos y verificación de integridad.</li>
+          <li>Capacitación a usuarios finales y equipo de soporte técnico.</li>
+          <li>Monitoreo inicial del sistema y soporte ante incidencias.</li>
+        </ul>
+        <h4>Roles involucrados:</h4>
+        <ul>
+          <li>DevOps: despliegue y configuración de ambientes.</li>
+          <li>Administrador de sistemas: asegura disponibilidad y rendimiento.</li>
+          <li>Soporte técnico: atiende incidencias y dudas de usuarios.</li>
+        </ul>
+        <h4>Entregables:</h4>
+        <ul class="deliverables">
+          <li>Manual de instalación y configuración completa.</li>
+          <li>Scripts de despliegue, migración y respaldo.</li>
+          <li>Guía de usuario final y documentación de soporte.</li>
+        </ul>
+        <img src="assets/despliegue.jpg" alt="Despliegue de Software">
+      </div>
+    </div>
+  </div>
+
+  <!-- Fase 7 -->
+  <div class="fase">
+    <input type="checkbox" id="fase7">
+    <div class="numero">07</div>
+    <div class="contenido">
+      <label class="header" for="fase7">
+        <div>
+          <h2>Mantenimiento de Software</h2>
+          <p>Modificación y actualización continua del software en producción</p>
+        </div>
+        <span class="expand-icon">+</span>
+      </label>
+      <div class="mas-info">
+        <p><b>Objetivo:</b> Mantener el software eficiente, seguro, actualizado y adaptado a cambios, garantizando continuidad del negocio y satisfacción del usuario.</p>
+
+        <!-- Correctivo -->
+        <div class="maintenance-subtype">
+          <h4>7.1 Mantenimiento Correctivo</h4>
+          <ul>
+            <li>Corrección inmediata de errores detectados en producción.</li>
+            <li>Pruebas de regresión para garantizar que no se afecten otras funciones.</li>
+            <li>Aplicación de parches y hotfixes críticos para seguridad y estabilidad.</li>
+          </ul>
+          <img src="assets/Mcorrectivo.png" alt="Mantenimiento Correctivo">
+        </div>
+
+        <!-- Preventivo -->
+        <div class="maintenance-subtype">
+          <h4>7.2 Mantenimiento Preventivo</h4>
+          <ul>
+            <li>Optimización del código y refactorización para mejorar rendimiento.</li>
+            <li>Actualización periódica de librerías y dependencias.</li>
+            <li>Revisión y actualización de documentación y manuales técnicos.</li>
+          </ul>
+          <img src="assets/Mpreventivo.png" alt="Mantenimiento Preventivo">
+        </div>
+
+        <!-- Adaptativo -->
+        <div class="maintenance-subtype">
+          <h4>7.3 Mantenimiento Adaptativo</h4>
+          <ul>
+            <li>Adaptación a cambios en el entorno tecnológico o plataformas nuevas.</li>
+            <li>Ajuste del software según cambios normativos o legales.</li>
+            <li>Integración con nuevos sistemas y servicios externos.</li>
+          </ul>
+          <img src="assets/Madaptatvo2.webp" alt="Mantenimiento Adaptativo">
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>&copy; 2025 - Laboratorio de Ingeniería de Software</p>
+</footer>
+
+</body>
+</html>
